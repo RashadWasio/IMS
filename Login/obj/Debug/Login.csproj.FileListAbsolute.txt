@@ -1,0 +1,17 @@
+E:\Class\Final\C#\IMS\Login\bin\Debug\Login.exe.config
+E:\Class\Final\C#\IMS\Login\bin\Debug\Login.exe
+E:\Class\Final\C#\IMS\Login\bin\Debug\Login.pdb
+E:\Class\Final\C#\IMS\Login\obj\Debug\Login.csproj.AssemblyReference.cache
+E:\Class\Final\C#\IMS\Login\obj\Debug\Login.Form1.resources
+E:\Class\Final\C#\IMS\Login\obj\Debug\Login.Form2.resources
+E:\Class\Final\C#\IMS\Login\obj\Debug\Login.Form3.resources
+E:\Class\Final\C#\IMS\Login\obj\Debug\Login.Form4.resources
+E:\Class\Final\C#\IMS\Login\obj\Debug\Login.Form5.resources
+E:\Class\Final\C#\IMS\Login\obj\Debug\Login.Properties.Resources.resources
+E:\Class\Final\C#\IMS\Login\obj\Debug\Login.csproj.GenerateResource.cache
+E:\Class\Final\C#\IMS\Login\obj\Debug\Login.csproj.CoreCompileInputs.cache
+E:\Class\Final\C#\IMS\Login\obj\Debug\Login.exe
+E:\Class\Final\C#\IMS\Login\obj\Debug\Login.pdb
+E:\Class\Final\C#\IMS\Login\obj\Debug\Login.Form6.resources
+E:\Class\Final\C#\IMS\Login\obj\Debug\Login.Form7.resources
+E:\Class\Final\C#\IMS\Login\obj\Debug\Login.Form8.resources
